@@ -1,0 +1,54 @@
+/* ====== Body / Home Container ====== */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #0d0d0d, #1a1a2e);
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+/* ====== Welcome Heading ====== */
+.home-container h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #00ffe0;
+  text-shadow: 0 0 8px #00ffe0, 0 0 15px #007bff;
+  animation: glow 2s infinite alternate;
+}
+
+/* ====== Main Heading ====== */
+.home-container h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #00ffe0, #007bff);
+  color: transparent;              /* fallback */
+  background-clip: text;           /* standard */
+  -webkit-background-clip: text;   /* Safari / Chrome */
+  -webkit-text-fill-color: transparent; /* Safari / Chrome */
+  text-shadow: 0 0 5px #00ffe0, 0 0 10px #007bff;
+  animation: neon 1.5s infinite alternate;
+}
+
+
+/* ====== Glow Animations ====== */
+@keyframes glow {
+  from {
+    text-shadow: 0 0 8px #00ffe0, 0 0 15px #007bff;
+  }
+  to {
+    text-shadow: 0 0 12px #00ffe0, 0 0 20px #007bff;
+  }
+}
+
+@keyframes neon {
+  from {
+    text-shadow: 0 0 5px #00ffe0, 0 0 10px #007bff;
+  }
+  to {
+    text-shadow: 0 0 15px #00ffe0, 0 0 25px #007bff;
+  }
+}
